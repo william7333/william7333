@@ -8,7 +8,7 @@
   <b>DevOps × AI Engineer</b> · Full-Stack Web Developer (RAG) · Search & Recommendation Systems
 </p>
 <p align="center">
-  Python 중심으로 <b>RAG(검색+추천)</b> 시스템을 만들고, <b>PostgreSQL(pgvector)</b> · <b>Elasticsearch(키워드+벡터)</b> · <b>Neo4j(그래프DB)</b>를 조합한 하이브리드 검색/추천 아키텍처에 흥미와 개발 경험이 있습니다.
+  Python  <b>RAG(검색+추천)</b>  <b>PostgreSQL(pgvector)</b> · <b>Elasticsearch(키워드+벡터)</b> · <b>Neo4j(그래프DB)</b>
 </p>
 
 <p align="center">
